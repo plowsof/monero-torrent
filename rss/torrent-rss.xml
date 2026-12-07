@@ -2,6 +2,20 @@
 <rss version="2.0">
   <channel>
   <item>
+    <title>Monero v0.18.5.5</title>
+    <link>https://github.com/plowsof/monero-torrent/releases/download/v0.18.5.5/monero-v0.18.5.5.torrent</link>
+    <guid isPermaLink="false">ebf966db711f94702071f7c86c88d9a2caf5f430</guid>
+    <pubDate>Mon, 07 Dec 2026 15:53:33 +0000</pubDate>
+    <description>Multi file torrent for Monero v0.18.5.5</description>
+  </item>
+  <item>
+    <title>Monero GUI v0.18.5.5</title>
+    <link>https://github.com/plowsof/monero-torrent/releases/download/v0.18.5.5/monero-gui-v0.18.5.5.torrent</link>
+    <guid isPermaLink="false">85ec0c10eaa333f65c263194bea037708e8c082d</guid>
+    <pubDate>Mon, 07 Dec 2026 15:53:33 +0000</pubDate>
+    <description>Multi file torrent for Monero GUI v0.18.5.5</description>
+  </item>
+  <item>
     <title>Monero v0.18.5.4</title>
     <link>https://github.com/plowsof/monero-torrent/releases/download/v0.18.5.4/monero-v0.18.5.4.torrent</link>
     <guid isPermaLink="false">84b490d5a55dfd86c317ae502c02257834878154</guid>
